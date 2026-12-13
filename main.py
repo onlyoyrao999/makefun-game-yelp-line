@@ -1,6 +1,11 @@
+"""One-line Yelp review written by a video game character."""
+
 import os
 
-LINE = "★★☆☆☆ Player sprints me into walls to 'test physics,' mashes through my cutscenes, hoards 99 elixirs for a rainy boss, dies to the tutorial slime, then blames my hitbox."
+LINE = (
+    "★★☆☆☆ Player rams me into walls to 'test the physics,' skips every cutscene I rehearsed, "
+    "hoards 99 elixirs 'for later,' dies to the tutorial slime, then blames my hitbox."
+)
 
 
 def main():
