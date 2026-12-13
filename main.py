@@ -1,6 +1,6 @@
 import os
 
-LINE = "★☆☆☆☆ Would not respawn: parked me AFK in lava during lunch, fed me to the same boss 31 times, hoarded 400 potions 'for later,' then rage-quit and blamed my hitbox."
+LINE = "★★☆☆☆ Player sprints me into walls to 'test physics,' mashes through my cutscenes, hoards 99 elixirs for a rainy boss, dies to the tutorial slime, then blames my hitbox."
 
 
 def main():
